@@ -1,0 +1,9 @@
+/* AutoTaxi - Application styles */
+
+#root {
+  width: 100%;
+  min-width: 0;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+}

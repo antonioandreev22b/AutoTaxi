@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary test files
+osrm-test.json
+
+# Supabase temporary files
+supabase/.temp/
+supabase/.branches/
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database backups
+*.dump
+*.backup
